@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divine India | Sacred Temples</title>
+    <meta name="description" content="Explore temples and pilgrimage sites across India, with history, timings and visitor information.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🪷%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+    <nav class="navbar container">
+
+        <a href="#home" class="logo">🪷 Divine India</a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#database">Explore</a>
+            <a href="#routes">Pilgrimages</a>
+            <a href="#contact">Contact</a>
+
+            <button
+                id="logoutBtn"
+                class="btn btn-primary"
+                type="button"
+                style="display: none;">
+                Logout
+            </button>
+        </div>
+
+    </nav>
+</header>
+
+
+<main>
+
+    <!-- home section -->
+    <section class="hero" id="home">
+
+        <div class="container hero-content">
+
+            <span class="eyebrow">A JOURNEY OF FAITH</span>
+
+            <h1>
+                Discover India's<br>
+                <span>Sacred Heritage</span>
+            </h1>
+
+            <p>
+                Explore magnificent temples, timeless traditions,
+                and spiritual destinations across India.
+            </p>
+
+            <a href="#database" class="btn btn-primary">
+                Discover Temples
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- temple db -->
+    <section class="section section-soft" id="database">
+
+        <div class="container">
+
+            <div class="database-heading">
+
+                <div>
+                    <span class="eyebrow">SACRED DESTINATIONS</span>
+
+                    <h2>Temple and Pilgrimage Database</h2>
+
+                    <p>
+                        Explore temples and pilgrimage sites
+                        from different states of India.
+                        Click View to read complete information.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- data -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <span>Total Destinations</span><br>
+                    <strong id="recordCount">0</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span>States Represented</span><br>
+                    <strong id="stateCount">0</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span>Temples</span><br>
+                    <strong id="customCount">0</strong>
+                </div>
+
+            </div>
+
+
+            <!-- state selection -->
+            <div class="database-panel">
+
+                <div class="toolbar">
+
+                    <label for="databaseState" class="sr-only">Filter by state</label>
+                    <select id="databaseState">
+                        <option value="">All States</option>
+                    </select>
+
+                </div>
+
+
+                <!-- db table -->
+                <div class="table-wrap">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Destination Name</th>
+                                <th scope="col">Location</th>
+                                <th scope="col">State</th>
+                                <th scope="col">Type</th>
+                                <th scope="col">Details</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="databaseTable">
+                            <!-- Supabase records appear here -->
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <noscript>
+                    <p class="empty-message">
+                        Please enable JavaScript to view the temple database.
+                    </p>
+                </noscript>
+
+                <p id="databaseEmpty" class="empty-message" hidden>
+                    No destinations found in this state.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- pilgriage route -->
+    <section class="section section-soft" id="routes">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">SPIRITUAL JOURNEYS</span>
+
+                <h2>Popular Pilgrimage Routes</h2>
+
+                <p>
+                    Discover important spiritual journeys
+                    and sacred destinations across India.
+                </p>
+
+            </div>
+
+
+            <div class="card-grid" id="routeGrid">
+
+                <article class="route-card">
+                    <span class="route-icon">🏔️</span>
+                    <h3>Char Dham Yatra</h3>
+                    <p>
+                        Yamunotri, Gangotri, Kedarnath,
+                        and Badrinath.
+                    </p>
+                </article>
+
+                <article class="route-card">
+                    <span class="route-icon">🛕</span>
+                    <h3>12 Jyotirlinga Yatra</h3>
+                    <p>
+                        Explore twelve revered shrines
+                        associated with Lord Shiva.
+                    </p>
+                </article>
+
+                <article class="route-card">
+                    <span class="route-icon">🙏</span>
+                    <h3>Buddhist Pilgrimage</h3>
+                    <p>
+                        Visit important sites connected
+                        with Gautama Buddha.
+                    </p>
+                </article>
+
+                <article class="route-card">
+                    <span class="route-icon">🪷</span>
+                    <h3>Ramayana Circuit</h3>
+                    <p>
+                        Discover destinations associated
+                        with the Ramayana.
+                    </p>
+                </article>
+
+                <article class="route-card">
+                    <span class="route-icon">🦚</span>
+                    <h3>Krishna Pilgrimage</h3>
+                    <p>
+                        Explore Mathura, Vrindavan,
+                        Dwarka, and more.
+                    </p>
+                </article>
+
+                <article class="route-card">
+                    <span class="route-icon">⛰️</span>
+                    <h3>Chota Char Dham</h3>
+                    <p>
+                        Plan a pilgrimage to Uttarakhand's
+                        sacred shrines.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- contact  -->
+    <section class="section container contact-grid" id="contact">
+
+        <div>
+
+            <span class="eyebrow">OUR PURPOSE</span>
+
+            <h2>Why Divine India?</h2>
+
+            <p>
+                Discover temple histories, sacred destinations,
+                festivals, and pilgrimage traditions across India.
+            </p>
+
+            <p>
+                Confirm opening dates and visitor guidelines
+                with official temple authorities before travelling.
+            </p>
+
+        </div>
+
+
+        <div class="contact-card">
+
+            <h2>Contact Us</h2>
+
+            <p>Your feedback helps us improve.</p>
+
+
+            <form id="contactForm">
+
+                <div class="field">
+
+                    <label for="name">Full Name</label>
+
+                    <input
+                        id="name"
+                        type="text"
+                        maxlength="100"
+                        autocomplete="name"
+                        required
+                        placeholder="Enter your name">
+
+                </div>
+
+
+                <div class="field">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        id="email"
+                        type="email"
+                        maxlength="254"
+                        autocomplete="email"
+                        required
+                        placeholder="Enter your email">
+
+                </div>
+
+
+                <div class="field">
+
+                    <label for="message">Message</label>
+
+                    <textarea
+                        id="message"
+                        rows="4"
+                        maxlength="1000"
+                        required
+                        placeholder="Write your message"></textarea>
+
+                </div>
+
+
+                <button class="btn btn-primary" type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <a href="#home" class="logo">🪷 Divine India</a>
+
+    <p>Celebrating India's sacred heritage.</p>
+
+    <p>© 2026 Divine India</p>
+
+</footer>
+
+
+<!-- popup -->
+<dialog id="viewTempleDialog" class="details-dialog" aria-labelledby="viewTempleName">
+
+    <div class="temple-details-card">
+
+        <span id="viewTempleLocation" class="card-tag"></span>
+
+        <h2 id="viewTempleName"></h2>
+
+
+        <!-- image -->
+        <img
+            id="viewTempleImage"
+            class="temple-detail-image"
+            src=""
+            alt="Temple or pilgrimage site"
+            style="display: none;">
+
+
+        <div class="temple-information">
+
+            <!--  information -->
+            <div>
+
+                <h3>Basic Information</h3>
+
+                <p>
+                    <strong>Destination Name:</strong>
+                    <span id="viewTempleNameInfo"></span>
+                </p>
+
+                <p>
+                    <strong>City / Location:</strong>
+                    <span id="viewTempleCity"></span>
+                </p>
+
+                <p>
+                    <strong>State:</strong>
+                    <span id="viewTempleState"></span>
+                </p>
+
+                <p>
+                    <strong>Destination Type:</strong>
+                    <span id="viewTempleType"></span>
+                </p>
+
+                <p>
+                    <strong>Main Deity:</strong>
+                    <span id="viewTempleDeity"></span>
+                </p>
+
+            </div>
+
+
+            <!-- history -->
+            <div>
+
+                <h3>History and Significance</h3>
+
+                <p id="viewTempleHistory"></p>
+
+            </div>
+
+
+            <!-- visitor information -->
+            <div>
+
+                <h3>Visitor Information</h3>
+
+                <p>
+                    <strong>Darshan Timings:</strong>
+                    <span id="viewTempleTimings"></span>
+                </p>
+
+                <p>
+                    <strong>Entry Fee:</strong>
+                    <span id="viewTempleFee"></span>
+                </p>
+
+                <p>
+                    <strong>Visitor Guidelines:</strong>
+                    <span id="viewTempleGuidelines"></span>
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <button
+            type="button"
+            id="dialogDone"
+            class="btn btn-primary">
+            Close
+        </button>
+
+    </div>
+
+</dialog>
+
+
+<!-- toast message -->
+<div id="toast" class="toast" role="status"></div>
+
+
+<!-- js -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="auth.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

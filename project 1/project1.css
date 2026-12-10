@@ -1,0 +1,341 @@
+*{
+    margin : 0;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: #080F14;
+    color: #F1E9DC;
+    font-family: 'Times New Roman', Times, serif;
+}
+html{
+    scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+}
+body{
+    overflow-y: scroll;
+}
+.page{
+    /* width: 100vh; */
+    height: 100vh;
+    scroll-snap-align: start;
+}
+
+/* page 1 */
+#hero{
+    min-height: calc(100vh - 80px);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 40px;
+    padding-bottom: 60px;
+}
+#webname{
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30%;
+    font-size: x-large;
+    text-transform: uppercase;
+}
+#webname h2{
+    background-color: transparent;
+}
+#menu_bar{
+    display: flex;
+    background-color: #131d24;
+    height: 7%;
+    width: 100%;
+    border-radius: 50px;
+    
+}
+#search{
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+input{
+    border-radius: 50px;
+    height: 40px;
+    width: 400px;
+    border: none;
+}
+input:hover{
+    height: 40px;
+    width: 400px;
+    background-color: black;
+    border: none;
+    box-shadow: 2px 2px 10px black;
+}
+input::placeholder{
+    font-size: large;
+}
+.menu_nav{
+    text-decoration: none;
+    width: 120px;
+    height: 40px;
+    display: flex;
+    border-radius: 50px;
+    align-content: center;
+    justify-content: center;
+    margin-left: 70px;
+    border: none;
+    font-size: 13px;
+    font-weight: 200;
+    text-transform: uppercase;
+}
+.menu_button:hover{
+    width: 120px;
+    height: 40px;
+    border-radius: 50px;
+    align-content: center;
+    margin-left: 70px;
+    border: none;
+    box-shadow: 2px 2px 10px black;
+    background-color: black;
+}
+#button_m{
+    background-color: transparent;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+.description{
+    width: 100%;
+    display: flex;
+}
+#sec_heading{
+    font-weight: 400;
+    font-size: 70px;
+}
+#small_heading{
+    font-weight: 300;
+}
+#paragraph{
+    font-size: 26px;
+    font-family: cursive;
+    font-weight: 300;
+    width: 70%;
+}
+#secondary_button button{
+    width: 200px;
+    border: none;
+    background-color: rgb(53, 39, 39);
+    font-size: medium;
+    text-transform: uppercase;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif ;
+}
+#secondary_button button:hover{
+    box-shadow:  5px 5px 20px black;
+}
+
+/* page 2 */
+
+.card-container {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.cards {
+    width: 275px;
+    height: 350px;
+    padding: 1px;
+    background-color: #10232D;
+    box-shadow: 2px 2px 10px black;
+}
+.cards:hover {
+    background-color: #162F3B;
+    box-shadow: 8px 8px 40px rgb(1, 1, 1)
+}
+
+.img {
+    background-color: transparent;
+    width: 100%;
+    height: 60%;
+    border: 2px solid #000;
+}
+#about h3{
+    background-color: transparent;
+}
+#about a{
+    background-color: transparent;
+    text-decoration: none;
+}
+#lightbox{
+    height: 0;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left:0;
+    overflow: hidden;
+    transition:all 2s ease-in-out;
+}
+#lightbox:target{
+    height: 80%;
+    width: 80%;
+    top:10%;
+    left: 10%;
+    background-color: #162F3B;
+}
+
+/* page 3 */
+
+#explore{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#outer{
+    height: 50vh;
+    width: 90vh;
+    background-color: #0d1b21;
+    border-radius: 20px;
+    box-shadow: 2px 2px 10px #162F3B;
+}
+#outer h1{
+    text-align: center;
+    background-color: transparent;
+    text-transform: uppercase;
+    font-size: 60px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 10;
+    text-shadow: white;
+}
+#outer p {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 10;
+    font-size: 18px;
+    background-color: transparent;
+}
+#inner{
+    margin: 60px;
+    border-radius: 20px;
+    background-color: #080F14;
+}
+#exp_sec{
+    border-radius: 20px;
+    display: flex;
+    background-color: transparent;
+}
+#exp_sec select{
+    background-color: transparent;
+    width: 13em;
+    border-radius: 20px;
+    border: none;
+    background-color: #10232D;
+    margin: 10px;
+}
+#exp_sec input{
+    background-color: #10232D;
+}
+#exp_scr_button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+}
+#exp_scr_button button{
+    width: 30%;
+    font-weight: 100;
+    font-size: large;
+    border: none;
+    border-radius:20px;
+    background-color: #10232D;
+}
+
+/* page4 */
+
+
+#outer_div_last{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    border: 2px solid black;
+    display: flex;
+}
+
+#inner_one{
+    height: 100%;
+    width: 60%;
+    margin-bottom: 10px;
+}
+
+#contact_section{
+    height: 100%;
+    width: 40%;
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+
+
+#last .contact-form {
+    width: 90%;
+    height: 82%;
+    margin: 5%;
+    background: white;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#last h1 {
+    text-align: center;
+    color: gold;
+    font-size: 200%;
+    margin-bottom: 10px;
+}
+
+#last h2 {
+    text-align: center;
+    color: #ccc;
+    margin-bottom: 10px;
+}
+
+#last p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+#last label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #333;
+}
+
+#last input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+#last textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+#last button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#last button:hover {
+    background-color: #214760;
+} 

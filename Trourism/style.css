@@ -1,0 +1,393 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #171311;
+    color: #eee4d7;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1140px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Header */
+.site-header {
+    background: #241713;
+    padding: 15px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #d6a95d;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a:hover {
+    color: #d6a95d;
+}
+
+#logoutBtn {
+    display: none;
+}
+
+/* Keyboard focus */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible {
+    outline: 2px solid #d6a95d;
+    outline-offset: 2px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1gtmPb9lZANeaPF3CW5H3CSJZSBiCe5nFWYkJ9qpqmg&s=10");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    padding: 60px 0;
+}
+
+.eyebrow {
+    color: #d6a95d;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #d6a95d;
+}
+
+.hero p {
+    max-width: 550px;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: #8b3529;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #64251d;
+}
+
+.hero .btn-primary {
+    background: #d6a95d;
+    color: #171311;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #d6a95d;
+    border: 1px solid #d6a95d;
+}
+
+/* Sections */
+.section {
+    padding: 60px 0;
+}
+
+.section-soft {
+    background: #211915;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #d6a95d;
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+/* Cards */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.route-card {
+    background: #29201b;
+    border: 1px solid #44352c;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.route-card h3 {
+    color: #d6a95d;
+    margin: 10px 0;
+}
+
+.route-card p {
+    color: #b9aa9b;
+}
+
+.card-tag {
+    background: #443025;
+    color: #d6a95d;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.route-card {
+    padding: 20px;
+}
+
+/* Database Section */
+.database-heading {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stat-card,.database-panel,.contact-card {
+    background: #29201b;
+    padding: 20px;
+    border: 1px solid #44352c;
+    border-radius: 8px;
+}
+
+.stat-card span {
+    color: #b9aa9b;
+}
+
+.stat-card strong {
+    color: #d6a95d;
+    font-size: 25px;
+}
+
+/* Forms */
+input,select,textarea {
+    width: 100%;
+    padding: 10px;
+    background: #211915;
+    color: white;
+    border: 1px solid #665044;
+    border-radius: 5px;
+}
+
+.field {
+    margin-bottom: 15px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 5px;
+    color: #d6a95d;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Tables */
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #44352c;
+}
+
+th {
+    background: #38281e;
+    color: #d6a95d;
+}
+
+td button {
+    padding: 6px 10px;
+    background: #443025;
+    color: #d6a95d;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Contact Section */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* Footer */
+.footer {
+    background: #100c0a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.footer .logo {
+    color: #d6a95d;
+}
+
+/* Dialog Boxes */
+.details-dialog {
+    background: #29201b;
+    color: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 25px;
+    margin: auto;
+    border: none;
+    border-radius: 10px;
+}
+
+/* Temple Details Popup */
+#viewTempleDialog {
+    width: min(90%, 700px);
+    max-width: none;
+    max-height: 85vh;
+    padding: 25px;
+    margin: auto;
+    background: #29201b;
+    color: white;
+    border: 1px solid #44352c;
+    border-radius: 12px;
+    overflow-y: auto;
+}
+#viewTempleImage {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 20px;
+}
+
+#viewTempleDialog::backdrop {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+/* Toast Message */
+.toast {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #d6a95d;
+    color: #171311;
+    padding: 12px 20px;
+    border-radius: 5px;
+}
+
+.toast.show {
+    display: block;
+}
+
+/* Mobile Responsive */
+@media (max-width: 850px) {
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    #viewTempleDialog {
+        width: 85%;
+        max-width: 85%;
+    }
+}
+
+@media (max-width: 650px) {
+    .card-grid,
+    .stats-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 10px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+
+    .database-heading {
+        flex-direction: column;
+    }
+
+    #viewTempleDialog {
+        width: 95%;
+        max-width: 95%;
+        max-height: 80vh;
+        padding: 15px;
+    }
+}

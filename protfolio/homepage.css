@@ -1,0 +1,259 @@
+html, body{
+    margin: 0;
+    min-height: 100%;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0F2430;
+    color: #F7E8C3;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+    background-image: url("ChatGPT Image Aug 26, 2026, 03_49_38 AM.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* HEADER */
+
+header {
+    height: 75px;
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+
+    background: rgba(15, 36, 48, 0.85);
+    backdrop-filter: blur(10px);
+}
+
+header h2 {
+    color: #FFD58A;
+}
+
+
+/* SEARCH */
+
+header input {
+    width: 420px;
+    height: 45px;
+
+    margin-left: auto;
+    margin-right: 30px;
+
+    padding: 0 20px;
+
+    border-radius: 25px;
+    border: 1px solid #80664A;
+
+    background: rgba(255, 255, 255, 0.08);
+    color: #F7E8C3;
+
+    outline: none;
+    font-size: 16px;
+}
+
+header input::placeholder {
+    color: #C8B99D;
+}
+
+
+/* LOGIN */
+
+#login {
+    padding: 11px 25px;
+
+    border: none;
+    border-radius: 25px;
+
+    background: #B97845;
+    color: #FFF4DC;
+
+    font-size: 15px;
+    cursor: pointer;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 600px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding-left: 8%;
+}
+
+
+/* HERO TEXT */
+
+#homescreen_description h4 {
+    color: #D99B5B;
+    letter-spacing: 4px;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+#homescreen_description h1 {
+    font-size: 58px;
+    max-width: 800px;
+    color: #F7E8C3;
+}
+
+
+/* DESCRIPTION */
+
+#description {
+    max-width: 650px;
+    margin-top: 20px;
+}
+
+#description p {
+    color: #D8C7A5;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.main-btn {
+    padding: 14px 28px;
+
+    border: 1px solid #D99B5B;
+    border-radius: 25px;
+
+    background: #B97845;
+    color: #FFF4DC;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: #D99B5B;
+    transform: translateY(-3px);
+}
+
+
+/* SECTION */
+
+.temples {
+    padding: 60px 0;
+}
+
+.section-title {
+    text-align: center;
+    color: #FFD58A;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+
+/* CARD CONTAINER */
+
+.card-container {
+    width: 100%;
+    overflow: hidden;
+}
+
+
+/* CARD TRACK */
+
+.card-track {
+    display: flex;
+    width: max-content;
+    gap: 25px;
+
+    animation: cardSlide 25s linear infinite;
+}
+
+
+/* PAUSE WHEN MOUSE IS OVER */
+
+.card-track:hover {
+    animation-play-state: paused;
+}
+
+
+/* CARD */
+
+.card {
+    width: 280px;
+    height: 350px;
+
+    flex-shrink: 0;
+
+    background: rgba(23, 47, 58, 0.95);
+
+    border: 1px solid rgba(217, 155, 91, 0.3);
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    border-color: #D99B5B;
+}
+
+
+/* CARD IMAGE */
+
+.card img {
+    width: 100%;
+    height: 210px;
+
+    object-fit: cover;
+}
+
+
+/* CARD TEXT */
+
+.card h3 {
+    margin: 18px 18px 8px;
+
+    color: #FFD58A;
+    font-size: 21px;
+}
+
+.card p {
+    margin-left: 18px;
+
+    color: #D8C7A5;
+}
+
+
+/* ANIMATION */
+
+@keyframes cardSlide {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(calc(-50% - 12.5px));
+    }
+
+}

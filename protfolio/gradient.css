@@ -1,0 +1,8 @@
+#container{
+    height: 400px;
+    width: 400px;
+    border: 2px solid black;
+    /* background: linear-gradient(120deg, red ,blue 100%); */
+    /* background: repeating-linear-gradient(red,blue 20%); */
+    background: radial-gradient(red,blue, cyan);
+}
